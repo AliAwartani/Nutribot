@@ -52,8 +52,5 @@ Next Steps
 2.Review the new model.ipynb Jupyter notebook for insights into the project's machine learning model
 
 3.you can create a new super user by runing this in terminal: python manage.py createsuperuser
-but for simplicity you can use my admin user:
-username:admin
-password:admin
 
 4.To view the database paste this link after running server and loging into admin account: http://127.0.0.1:8000/admin/
