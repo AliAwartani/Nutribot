@@ -1,6 +1,6 @@
 # Nutribot Project Setup Guide
 
-Welcome to my Final Year Project, Nutribot! A Django web app to help users plan meals and find recipies This guide will walk you through setting up the Nutribot Django application on your computer,Just follow these steps:
+Welcome to my Final Year Project, Nutribot! A Django web app to help users plan meals and find recipes This guide will walk you through setting up the Nutribot Django application on your computer,Just follow these steps:
 
 ## Prerequisites
 
@@ -20,7 +20,7 @@ Navigate to the project's directory using the terminal (on macOS or Linux) or co
 cd path/to/nutribot
 Replace path/to/nutribot with the actual path where you extracted the Nutribot project.
 
-3. Create a Virtual Environment (optional but I highly recomend it)
+3. Create a Virtual Environment (optional but I highly recommend it)
 A virtual environment is a self-contained directory that contains a Python installation for a particular version of Python, plus a number of additional packages. This keeps dependencies required by different projects in separate places.
 
 
@@ -44,13 +44,13 @@ pip install -r requirements.txt
 python manage.py runserver
 After running this command, you should see output indicating the server is running. You can then access the Nutribot application by going
 to http://127.0.0.1:8000/ in your web browser. 
-(I found that google chrome is the best browser to use so i highly recomend you use that for best results)
+(I found that google chrome is the best browser to use so i highly recommend you use that for best results)
 
 Next Steps
 1.create an account and explore the Nutribot application in your web browser.
 
 2.Review the new model.ipynb Jupyter notebook for insights into the project's machine learning model
 
-3.you can create a new super user by runing this in terminal: python manage.py createsuperuser
+3.you can create a new super user by running this in terminal: python manage.py createsuperuser
 
-4.To view the database paste this link after running server and loging into admin account: http://127.0.0.1:8000/admin/
+4.To view the database paste this link after running server and logging into admin account: http://127.0.0.1:8000/admin/
